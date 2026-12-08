@@ -13,7 +13,7 @@ export const site = {
   roleStack:
     "React · Next.js · TypeScript · FastAPI · Node.js · PostgreSQL · RAG",
   tagline:
-    "Software Engineer and Full-Stack Developer with production React/TypeScript interfaces, FastAPI and Node.js APIs, and PostgreSQL-backed RAG features at Whilter.AI — plus deployed products with OpenRouter, embeddings, and document intelligence.",
+    "Software Developer with production React/TypeScript interfaces, FastAPI and Node.js APIs, and PostgreSQL-backed RAG features at Whilter.AI — plus deployed products with OpenRouter, embeddings, and document intelligence.",
   availability: "Open to full-time · India & remote",
   location: "Faridabad, Haryana, India",
   phone: "+91 8802518567",
@@ -43,7 +43,7 @@ export const resumeContactLinks: ResumeContactItem[] = [
   { label: "GitHub", href: site.github },
 ];
 
-/** Default (Software Engineer) resume summary — AI-targeted copy lives in resume-variants. */
+/** Default (Software Developer) resume summary — AI-targeted copy lives in resume-variants. */
 export const resumeSummary = defaultResume.summary;
 
 export const engineeringHighlights = [
@@ -141,7 +141,7 @@ export const sectionCopy = {
     recruiterBullets: [
       "Software Engineer Trainee at Whilter.AI (Dec 2025 — Jun 2026) — 8+ production features across frontend, backend, and PostgreSQL",
       "Three live demos: Debrief (streaming RAG Q&A), Penaven — AI Ops Desk (Support + Hiring), and AI Sales Assistant CRM",
-      "Open to full-time Software Engineer and Full-Stack roles · India & remote",
+      "Open to full-time Software Developer roles · India & remote",
       `Second resume for GenAI / RAG postings: ${targetedResume.role}`,
     ],
     stackHelper:
@@ -158,7 +158,7 @@ export const sectionCopy = {
   },
   contact: {
     title: "Open to full-time software engineering roles",
-    description: `Especially Software Engineer and Full-Stack teams shipping React/TypeScript products. For Generative AI, LLM, or RAG postings, download the ${targetedResume.role} resume. Email is fastest.`,
+    description: `Especially Software Developer roles on teams shipping React/TypeScript products. For Generative AI, LLM, or RAG postings, download the ${targetedResume.role} resume. Email is fastest.`,
     responseTime: "I typically respond within 2 business days.",
     emailLabel: "Email Yatharth",
   },
@@ -189,7 +189,7 @@ export const freelanceOffer = {
   pitch:
     "I can show a working version in 10 minutes. If it matches how you screen CVs or handle FAQs, I customize it for your firm — deposit before build.",
   identityNote:
-    "You hire Yatharth Sharma, a software engineer in Faridabad who builds AI hiring tools. There is no separate company name to remember.",
+    "You hire Yatharth Sharma, a software developer in Faridabad who builds AI hiring tools. There is no separate company name to remember.",
   demoLabel: "Live demo — no sign-in",
   walkthroughLabel: "Request a walkthrough",
   whatsappLabel: "Chat on WhatsApp",
@@ -355,7 +355,7 @@ export const linkedInProfileSnapshot = {
   headline:
     `${defaultResume.role} — React/TypeScript, FastAPI, Node.js, PostgreSQL`,
   about:
-    "Software Engineer and Full-Stack Developer. As a Software Engineer Trainee at Whilter.AI I built production React/TypeScript interfaces, FastAPI and Node.js APIs, and PostgreSQL-backed RAG features. I also ship Debrief (streaming RAG Q&A), Penaven — AI Ops Desk (Support + Hiring), and AI Sales Assistant CRM. Portfolio and both resumes: https://yatharthsharma.vercel.app. Open to full-time Software Engineer and Full-Stack roles — India and remote-friendly.",
+    "Software Developer. As a Software Engineer Trainee at Whilter.AI I built production React/TypeScript interfaces, FastAPI and Node.js APIs, and PostgreSQL-backed RAG features. I also ship Debrief (streaming RAG Q&A), Penaven — AI Ops Desk (Support + Hiring), and AI Sales Assistant CRM. Portfolio and both resumes: https://yatharthsharma.vercel.app. Open to full-time Software Developer roles — India and remote-friendly.",
   interests: ["Web Development", "Full-Stack Engineering", "AI & LLM Integration", "React"],
   currentlyLearning: [...skillBuilding],
   achievements: ["Pull Shark x2", "Quickdraw", "YOLO"],

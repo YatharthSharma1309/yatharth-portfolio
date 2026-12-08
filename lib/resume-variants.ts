@@ -87,12 +87,12 @@ export const resumeProfiles: Record<ResumeVariantId, ResumeProfile> = {
     id: "fullstack",
     filename: "yatharth-sharma-resume.pdf",
     downloadName: "Yatharth-Sharma-Resume.pdf",
-    label: "Software Engineer / Full-Stack",
+    label: "Software Developer",
     whenToUse:
-      "Default PDF for Software Engineer and Full-Stack roles — React, Next.js, TypeScript, FastAPI, Node.js, Python, and PostgreSQL.",
-    role: "Software Engineer | Full-Stack Developer",
+      "Default PDF for Software Developer roles — React, Next.js, TypeScript, FastAPI, Node.js, Python, and PostgreSQL.",
+    role: "Software Developer",
     summary:
-      "Software Engineer and Full-Stack Developer with production experience building React/TypeScript applications, FastAPI and Node.js APIs, PostgreSQL-backed systems, and RAG/LLM-integrated products at Whilter.AI. Delivered 8+ end-to-end features across frontend, backend, PostgreSQL, document-processing pipelines, and REST APIs for multi-tenant SaaS.",
+      "Software Developer with production experience building React/TypeScript applications, FastAPI and Node.js APIs, PostgreSQL-backed systems, and RAG/LLM-integrated products at Whilter.AI. Delivered 8+ end-to-end features across frontend, backend, PostgreSQL, document-processing pipelines, and REST APIs for multi-tenant SaaS.",
     skillKeywords:
       "JavaScript, TypeScript, Python, SQL, React, Next.js, HTML5, CSS3, Tailwind CSS, FastAPI, Node.js, Express, REST APIs, PostgreSQL, Prisma, JWT, OAuth, RAG, LLM APIs, Embeddings, Semantic Search, pgvector, OpenRouter, OCR, Streaming APIs, Azure, AWS, Vercel, Railway, Neon, Docker, Git, GitHub, Playwright, Vitest",
     skillCategories: [

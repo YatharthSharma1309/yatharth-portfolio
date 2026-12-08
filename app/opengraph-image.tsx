@@ -78,7 +78,7 @@ export default function OpenGraphImage() {
             maxWidth: 900,
           }}
         >
-          Full-stack software engineer shipping React/TypeScript UIs, APIs, and PostgreSQL-backed
+          Software developer shipping React/TypeScript UIs, APIs, and PostgreSQL-backed
           products. Open to full-time roles.
         </p>
         <div

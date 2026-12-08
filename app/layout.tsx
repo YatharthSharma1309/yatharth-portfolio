@@ -26,7 +26,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 const seoDescription =
-  "Software Engineer and Full-Stack Developer. Built production React/TypeScript, FastAPI/Node.js, PostgreSQL, and RAG features at Whilter.AI. Open to full-time software engineering roles.";
+  "Software Developer. Built production React/TypeScript, FastAPI/Node.js, PostgreSQL, and RAG features at Whilter.AI. Open to full-time software engineering roles.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   description: seoDescription,
   keywords: [
     "full-stack",
-    "software engineer",
+    "software developer",
     "AI",
     "RAG",
     "React",
