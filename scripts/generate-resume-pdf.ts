@@ -35,6 +35,11 @@ function outputPath(variant: ResumeVariantId): string {
 }
 
 async function renderVariant(variant: ResumeVariantId): Promise<void> {
+  // The Full-Stack PDF is a hand-maintained file (exported from Word). Never overwrite it.
+  if (variant === "fullstack") {
+    console.log("Keeping the committed Full-Stack resume PDF.");
+    return;
+  }
   const { ResumeDocument } = await import("./ResumeDocument");
   const destination = outputPath(variant);
   mkdirSync(dirname(destination), { recursive: true });
