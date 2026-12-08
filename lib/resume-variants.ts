@@ -348,7 +348,7 @@ export const resumeProfiles: Record<ResumeVariantId, ResumeProfile> = {
 export const defaultResumeVariant: ResumeVariantId = "fullstack";
 
 /** Bump when regenerating PDFs so browsers pick up the new file. */
-export const RESUME_ASSET_VERSION = "20260925b";
+export const RESUME_ASSET_VERSION = "20261208";
 
 export function resumePublicHref(filename: string): string {
   return `/resume/${filename}?v=${RESUME_ASSET_VERSION}`;
@@ -367,9 +367,9 @@ export const resumeDownloads: Record<ResumeVariantId, ResumeDownloadItem> = {
   fullstack: {
     href: resumePublicHref(resumeProfiles.fullstack.filename),
     download: resumeProfiles.fullstack.downloadName,
-    label: `Resume · ${resumeProfiles.fullstack.label}`,
-    compactLabel: "Resume · Full-Stack",
-    shortHint: "Default for Software Engineer and Full-Stack roles",
+    label: "Resume · Software Developer",
+    compactLabel: "Resume · Software Developer",
+    shortHint: "Default for Software Developer roles",
     whenToUse: resumeProfiles.fullstack.whenToUse,
   },
   ai: {
