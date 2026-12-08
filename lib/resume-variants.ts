@@ -174,11 +174,11 @@ export const resumeProfiles: Record<ResumeVariantId, ResumeProfile> = {
         ],
       },
       {
-        title: "OpsConcierge — AI Ops Desk (Support + Hiring)",
+        title: "Penaven — AI Ops Desk (Support + Hiring)",
         live: true,
         stack: ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "Clerk", "OpenRouter", "RAG"],
         bullets: [
-          "Built multi-tenant OpsConcierge: RAG-grounded support (KB, chat, tickets, widget) plus hiring—resume parsing, JD scoring, and interview-question generation.",
+          "Built multi-tenant Penaven: RAG-grounded support (KB, chat, tickets, widget) plus hiring—resume parsing, JD scoring, and interview-question generation.",
           "Implemented Clerk authentication, Prisma/PostgreSQL workflows, and OpenRouter LLM APIs for hiring and support.",
         ],
       },
@@ -204,7 +204,7 @@ export const resumeProfiles: Record<ResumeVariantId, ResumeProfile> = {
       "Targeted PDF for Generative AI, LLM, RAG, and AI application engineering postings — headed AI / GenAI Engineer | RAG & LLM Applications.",
     role: "AI / GenAI Engineer | RAG & LLM Applications",
     summary:
-      "AI / GenAI Engineer with production experience building RAG pipelines, document-intelligence systems, and LLM-integrated full-stack products at Whilter.AI. Delivered 8+ production features on IntelliRAG and shipped Debrief, OpsConcierge, and AI Sales Assistant CRM.",
+      "AI / GenAI Engineer with production experience building RAG pipelines, document-intelligence systems, and LLM-integrated full-stack products at Whilter.AI. Delivered 8+ production features on IntelliRAG and shipped Debrief, Penaven, and AI Sales Assistant CRM.",
     skillKeywords:
       "Python, TypeScript, JavaScript, SQL, RAG, LLM Applications, Embeddings, Semantic Search, pgvector, Prompt Engineering, OCR, Streaming, FastAPI, Node.js, Express, REST APIs, PostgreSQL, Prisma, JWT, OAuth, React, Next.js, Tailwind CSS, OpenRouter, Azure, AWS, Vercel, Railway, Neon, Docker, Git, GitHub, Playwright, Vitest",
     skillCategories: [
@@ -308,11 +308,11 @@ export const resumeProfiles: Record<ResumeVariantId, ResumeProfile> = {
         ],
       },
       {
-        title: "OpsConcierge — AI Ops Desk (Support + Hiring)",
+        title: "Penaven — AI Ops Desk (Support + Hiring)",
         live: true,
         stack: ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "Clerk", "OpenRouter", "RAG"],
         bullets: [
-          "Built multi-tenant OpsConcierge with RAG-grounded support and AI recruitment in one workspace.",
+          "Built multi-tenant Penaven with RAG-grounded support and AI recruitment in one workspace.",
           "Shipped resume parsing, JD scoring, interview-question generation, and RAG-assisted support/ticket flows.",
         ],
       },

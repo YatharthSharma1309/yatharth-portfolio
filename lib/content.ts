@@ -140,7 +140,7 @@ export const sectionCopy = {
       "React, TypeScript, FastAPI, Node.js, and PostgreSQL in production, plus RAG and LLM integrations where the product needs them.",
     recruiterBullets: [
       "Software Engineer Trainee at Whilter.AI (Dec 2025 — Jun 2026) — 8+ production features across frontend, backend, and PostgreSQL",
-      "Three live demos: Debrief (streaming RAG Q&A), OpsConcierge — AI Ops Desk (Support + Hiring), and AI Sales Assistant CRM",
+      "Three live demos: Debrief (streaming RAG Q&A), Penaven — AI Ops Desk (Support + Hiring), and AI Sales Assistant CRM",
       "Open to full-time Software Engineer and Full-Stack roles · India & remote",
       `Second resume for GenAI / RAG postings: ${targetedResume.role}`,
     ],
@@ -259,7 +259,7 @@ export const freelanceOffer = {
     },
     {
       q: "What is included in a setup?",
-      a: "Your FAQs or jobs on the live OpsConcierge desk, the widget or hiring lane, lead capture, and 30 days of bug fixes in scope. Monthly retain covers small changes and hosting coordination. AI API is billed at cost.",
+      a: "Your FAQs or jobs on the live Penaven desk, the widget or hiring lane, lead capture, and 30 days of bug fixes in scope. Monthly retain covers small changes and hosting coordination. AI API is billed at cost.",
     },
     {
       q: "Do you guarantee interviews, placements, or leads?",
@@ -355,7 +355,7 @@ export const linkedInProfileSnapshot = {
   headline:
     `${defaultResume.role} — React/TypeScript, FastAPI, Node.js, PostgreSQL`,
   about:
-    "Software Engineer and Full-Stack Developer. As a Software Engineer Trainee at Whilter.AI I built production React/TypeScript interfaces, FastAPI and Node.js APIs, and PostgreSQL-backed RAG features. I also ship Debrief (streaming RAG Q&A), OpsConcierge — AI Ops Desk (Support + Hiring), and AI Sales Assistant CRM. Portfolio and both resumes: https://yatharthsharma.vercel.app. Open to full-time Software Engineer and Full-Stack roles — India and remote-friendly.",
+    "Software Engineer and Full-Stack Developer. As a Software Engineer Trainee at Whilter.AI I built production React/TypeScript interfaces, FastAPI and Node.js APIs, and PostgreSQL-backed RAG features. I also ship Debrief (streaming RAG Q&A), Penaven — AI Ops Desk (Support + Hiring), and AI Sales Assistant CRM. Portfolio and both resumes: https://yatharthsharma.vercel.app. Open to full-time Software Engineer and Full-Stack roles — India and remote-friendly.",
   interests: ["Web Development", "Full-Stack Engineering", "AI & LLM Integration", "React"],
   currentlyLearning: [...skillBuilding],
   achievements: ["Pull Shark x2", "Quickdraw", "YOLO"],
@@ -474,10 +474,10 @@ export const portfolioLinks: PortfolioLink[] = [
     stack: ["React", "TypeScript", "FastAPI", "PostgreSQL", "pgvector", "OpenRouter", "Vercel", "Railway", "Neon"],
   },
   {
-    title: "OpsConcierge — AI Ops Desk (Support + Hiring)",
+    title: "Penaven — AI Ops Desk (Support + Hiring)",
     description:
       "Multi-tenant SaaS for small businesses: RAG support (KB, chat, tickets, widget), auditable execution logs, and AI hiring (resume parsing, JD scoring, pipeline).",
-    href: "https://github.com/YatharthSharma1309/opsconcierge",
+    href: "https://github.com/YatharthSharma1309/penaven",
     status: demoStatus(getDemoUrl("opsConcierge")),
     external: true,
     featured: true,
@@ -485,7 +485,7 @@ export const portfolioLinks: PortfolioLink[] = [
     problem:
       "Small teams answer the same support questions at night and manually screen resumes with no rubric — usually across separate tools.",
     result:
-      "Built OpsConcierge: widget intake → RAG-grounded FAQ answers → escalation with full transcript → execution log; plus resume parsing, JD scoring, interview-question generation, and hiring pipeline.",
+      "Built Penaven: widget intake → RAG-grounded FAQ answers → escalation with full transcript → execution log; plus resume parsing, JD scoring, interview-question generation, and hiring pipeline.",
     stack: ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "Clerk", "OpenRouter", "RAG"],
   },
   {

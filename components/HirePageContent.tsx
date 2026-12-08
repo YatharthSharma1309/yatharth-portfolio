@@ -126,7 +126,7 @@ export function HirePageContent() {
           <SectionIntro
             eyebrow="What you get"
             title="Four things the desk does"
-            description="This is the live OpsConcierge demo, customized for your FAQs and jobs — not a new product I would spend months building first."
+            description="This is the live Penaven demo, customized for your FAQs and jobs — not a new product I would spend months building first."
           />
           <ul className="mt-10 grid gap-4 sm:grid-cols-2">
             {freelanceOffer.howItWorks.map((item) => (
