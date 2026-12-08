@@ -54,7 +54,6 @@ const education = [
 ] as const;
 
 const certifications = [
-  "OpenAI Build Week 2026 — Debrief (decision-intelligence / RAG workspace)",
   "Microsoft Certified: Azure AI Fundamentals · Azure Fundamentals · Azure Data Fundamentals",
   "Excellent Contributor Award — Alibaba Cloud Low Code Development Contest 2022",
 ] as const;

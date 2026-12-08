@@ -165,7 +165,7 @@ export const sectionCopy = {
   certifications: {
     title: "Certifications & recognition",
     description:
-      "Azure fundamentals credentials, OpenAI Build Week, and the Alibaba Cloud contributor award — the strongest signals alongside the live projects above.",
+      "Azure fundamentals credentials and the Alibaba Cloud contributor award — the strongest signals alongside the live projects above.",
   },
   journey: {
     title: "From analytics into production software engineering",
@@ -433,7 +433,6 @@ export const education = [
 ];
 
 export const certifications = [
-  "OpenAI Build Week 2026 — Debrief (decision-intelligence / RAG workspace)",
   "Microsoft Certified: Azure AI Fundamentals",
   "Microsoft Certified: Azure Fundamentals",
   "Microsoft Certified: Azure Data Fundamentals",
