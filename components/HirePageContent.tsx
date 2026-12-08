@@ -12,7 +12,7 @@ function whatsappHref(text: string) {
 }
 
 export function HirePageContent() {
-  const demoBase = getDemoUrl("opsConcierge") ?? "https://support-ai-nine-mu.vercel.app";
+  const demoBase = getDemoUrl("opsConcierge") ?? "https://penaven.vercel.app";
   const hiringDemo = `${demoBase}${freelanceOffer.demoHiringPath}`;
   const widgetDemo = `${demoBase}${freelanceOffer.demoWidgetPath}`;
   const whatsapp = whatsappHref(freelanceOffer.whatsappText);

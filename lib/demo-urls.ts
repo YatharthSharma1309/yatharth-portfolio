@@ -1,6 +1,6 @@
 /** Canonical production demos — used when env vars are unset (keeps SSR/client in sync). */
 export const productionDemoUrls = {
-  opsConcierge: "https://support-ai-nine-mu.vercel.app",
+  opsConcierge: "https://penaven.vercel.app",
   salesCRM: "https://ai-sales-assistant-crm.vercel.app",
 } as const;
 
