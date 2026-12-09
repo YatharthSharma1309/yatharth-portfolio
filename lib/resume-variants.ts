@@ -91,7 +91,7 @@ export const resumeProfiles: Record<ResumeVariantId, ResumeProfile> = {
       "Default PDF for Software Developer roles — React, Next.js, TypeScript, FastAPI, Node.js, Python, and PostgreSQL.",
     role: "Software Developer",
     summary:
-      "Software Developer with production experience building React/TypeScript applications, FastAPI and Node.js APIs, PostgreSQL-backed systems, and RAG/LLM-integrated products at Whilter.AI. Delivered 8+ end-to-end features across frontend, backend, PostgreSQL, document-processing pipelines, and REST APIs for multi-tenant SaaS.",
+      "Software Developer with production front-end experience building React/TypeScript features at Whilter.AI, and full-stack projects built with FastAPI, Node.js, PostgreSQL, and RAG/LLM integrations.",
     skillKeywords:
       "JavaScript, TypeScript, Python, SQL, React, Next.js, HTML5, CSS3, Tailwind CSS, FastAPI, Node.js, Express, REST APIs, PostgreSQL, Prisma, JWT, OAuth, RAG, LLM APIs, Embeddings, Semantic Search, pgvector, OpenRouter, OCR, Streaming APIs, Azure, AWS, Vercel, Railway, Neon, Docker, Git, GitHub, Playwright, Vitest",
     skillCategories: [
@@ -124,10 +124,9 @@ export const resumeProfiles: Record<ResumeVariantId, ResumeProfile> = {
         location: "Gurugram, Haryana",
         featured: true,
         bullets: [
-          "Shipped production React/TypeScript UI and FastAPI/Node.js APIs for IntelliRAG, Whilter.AI's document-intelligence RAG platform used in enterprise workflows.",
-          "Owned 8+ end-to-end features—application workflows, admin dashboards, document-processing pipelines, and REST API integrations—across frontend, backend, and PostgreSQL.",
-          "Built shared React components and backend modules reused across multi-tenant SaaS tenants.",
-          "Wired PDF/DOCX ingestion, semantic search, RAG retrieval, and streaming RAG Q&A into live product workflows.",
+          "Built React/TypeScript front-end features for IntelliRAG, an enterprise document-intelligence platform.",
+          "Worked in a shared team codebase using Git branches and merges.",
+          "Fixed API documentation and cross-origin (CORS) configuration issues in the platform's back end.",
         ],
       },
       {
@@ -203,7 +202,7 @@ export const resumeProfiles: Record<ResumeVariantId, ResumeProfile> = {
       "Targeted PDF for Generative AI, LLM, RAG, and AI application engineering postings — headed AI / GenAI Engineer | RAG & LLM Applications.",
     role: "AI / GenAI Engineer | RAG & LLM Applications",
     summary:
-      "AI / GenAI Engineer with production experience building RAG pipelines, document-intelligence systems, and LLM-integrated full-stack products at Whilter.AI. Delivered 8+ production features on IntelliRAG and shipped Debrief, Penaven, and AI Sales Assistant CRM.",
+      "AI / GenAI-focused developer who built React/TypeScript front-end features at Whilter.AI for a document-intelligence platform and shipped Debrief, Penaven, and AI Sales Assistant CRM.",
     skillKeywords:
       "Python, TypeScript, JavaScript, SQL, RAG, LLM Applications, Embeddings, Semantic Search, pgvector, Prompt Engineering, OCR, Streaming, FastAPI, Node.js, Express, REST APIs, PostgreSQL, Prisma, JWT, OAuth, React, Next.js, Tailwind CSS, OpenRouter, Azure, AWS, Vercel, Railway, Neon, Docker, Git, GitHub, Playwright, Vitest",
     skillCategories: [
@@ -257,10 +256,9 @@ export const resumeProfiles: Record<ResumeVariantId, ResumeProfile> = {
         location: "Gurugram, Haryana",
         featured: true,
         bullets: [
-          "Shipped production UI and services for IntelliRAG, an enterprise document-intelligence and RAG platform at Whilter.AI.",
-          "Implemented PDF/DOCX ingestion pipelines: chunking, embeddings, retrieval, and LLM generation wired into the product.",
-          "Owned 8+ end-to-end features including citation-backed RAG chat, admin workflows, and document-processing pipelines across frontend, backend, and PostgreSQL.",
-          "Integrated OpenRouter LLM APIs, semantic search, and streaming RAG Q&A for live, in-app AI interactions in a B2B SaaS product.",
+          "Built React/TypeScript front-end features for IntelliRAG, an enterprise document-intelligence platform.",
+          "Worked in a shared team codebase using Git branches and merges.",
+          "Fixed API documentation and cross-origin (CORS) configuration issues in the platform's back end.",
         ],
       },
       {
@@ -325,9 +323,9 @@ export const resumeProfiles: Record<ResumeVariantId, ResumeProfile> = {
       },
       {
         title: "IntelliRAG — Enterprise RAG Platform",
-        stack: ["FastAPI", "PostgreSQL", "pgvector", "Embeddings", "Semantic Search", "LLM APIs"],
+        stack: ["React", "TypeScript"],
         bullets: [
-          "Contributed to Whilter.AI's private enterprise RAG stack (ingestion through streaming generation). Source confidential.",
+          "Contributed front-end features to Whilter.AI's private document-intelligence platform. Source confidential.",
         ],
       },
       {
@@ -347,7 +345,7 @@ export const resumeProfiles: Record<ResumeVariantId, ResumeProfile> = {
 export const defaultResumeVariant: ResumeVariantId = "fullstack";
 
 /** Bump when regenerating PDFs so browsers pick up the new file. */
-export const RESUME_ASSET_VERSION = "20261209";
+export const RESUME_ASSET_VERSION = "20261209b";
 
 export function resumePublicHref(filename: string): string {
   return `/resume/${filename}?v=${RESUME_ASSET_VERSION}`;

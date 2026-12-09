@@ -13,7 +13,7 @@ export const site = {
   roleStack:
     "React · Next.js · TypeScript · FastAPI · Node.js · PostgreSQL · RAG",
   tagline:
-    "Software Developer with production React/TypeScript interfaces, FastAPI and Node.js APIs, and PostgreSQL-backed RAG features at Whilter.AI — plus deployed products with OpenRouter, embeddings, and document intelligence.",
+    "Software Developer with production React/TypeScript front-end experience at Whilter.AI — plus full-stack products deployed with Next.js, FastAPI, PostgreSQL, OpenRouter, and embeddings.",
   availability: "Open to full-time · India & remote",
   location: "Faridabad, Haryana, India",
   phone: "+91 8802518567",
@@ -47,22 +47,22 @@ export const resumeContactLinks: ResumeContactItem[] = [
 export const resumeSummary = defaultResume.summary;
 
 export const engineeringHighlights = [
-  "Delivered 8+ end-to-end features at Whilter.AI across frontend, backend, and PostgreSQL",
+  "Built React/TypeScript front-end features at Whilter.AI for a document-intelligence platform",
   "Built Debrief for OpenAI Build Week 2026 with cited Decision Briefs and streaming RAG Q&A",
-  "Production React/TypeScript interfaces and FastAPI/Node.js APIs on IntelliRAG",
+  "Three live full-stack projects of my own: Debrief, Penaven, and AI Sales Assistant CRM",
 ] as const;
 
 export const heroMetrics = [
   { value: "3", label: "Live demos" },
-  { value: "8+", label: "Whilter.AI features" },
+  { value: "4", label: "Roles and internships" },
   { value: "3", label: "Azure certifications" },
   { value: "3", label: "Flagship builds" },
 ] as const;
 
 export const aboutParagraphs = [
-  "I build software end to end — React/TypeScript interfaces, FastAPI and Node.js APIs, PostgreSQL-backed systems, and the AI-integrated features those products need.",
-  "I own full vertical slices: responsive UIs, REST endpoints, request validation, and integrations — so features move from idea to production with fewer hand-offs between layers.",
-  "At Whilter.AI (Dec 2025 — Jun 2026) I worked as a Software Engineer Trainee and delivered production React/TypeScript interfaces, FastAPI and Node.js APIs, and RAG document-intelligence workflows for IntelliRAG.",
+  "In my own projects I build software end to end — React/TypeScript interfaces, FastAPI and Node.js APIs, PostgreSQL-backed systems, and the AI-integrated features those products need.",
+  "In those projects I own full vertical slices: responsive UIs, REST endpoints, request validation, and integrations — so features move from idea to production with fewer hand-offs between layers.",
+  "At Whilter.AI (Dec 2025 — Jun 2026) I worked as a Software Engineer Trainee and built React/TypeScript front-end features for IntelliRAG, a document-intelligence platform.",
 ];
 
 export const skillCategories = [
@@ -135,11 +135,11 @@ export const twinWelcome =
 
 export const sectionCopy = {
   about: {
-    title: "Production full-stack engineering — with real AI product experience",
+    title: "Front-end engineering in production — with full-stack AI projects of my own",
     description:
-      "React, TypeScript, FastAPI, Node.js, and PostgreSQL in production, plus RAG and LLM integrations where the product needs them.",
+      "React and TypeScript in production at Whilter.AI, with full-stack and RAG/LLM work in my own deployed projects.",
     recruiterBullets: [
-      "Software Engineer Trainee at Whilter.AI (Dec 2025 — Jun 2026) — 8+ production features across frontend, backend, and PostgreSQL",
+      "Software Engineer Trainee at Whilter.AI (Dec 2025 — Jun 2026) — React/TypeScript front-end features for a document-intelligence platform",
       "Three live demos: Debrief (streaming RAG Q&A), Penaven — AI Ops Desk (Support + Hiring), and AI Sales Assistant CRM",
       "Open to full-time Software Developer roles · India & remote",
       `Second resume for GenAI / RAG postings: ${targetedResume.role}`,
@@ -355,7 +355,7 @@ export const linkedInProfileSnapshot = {
   headline:
     `${defaultResume.role} — React/TypeScript, FastAPI, Node.js, PostgreSQL`,
   about:
-    "Software Developer. As a Software Engineer Trainee at Whilter.AI I built production React/TypeScript interfaces, FastAPI and Node.js APIs, and PostgreSQL-backed RAG features. I also ship Debrief (streaming RAG Q&A), Penaven — AI Ops Desk (Support + Hiring), and AI Sales Assistant CRM. Portfolio and both resumes: https://yatharthsharma.vercel.app. Open to full-time Software Developer roles — India and remote-friendly.",
+    "Software Developer. As a Software Engineer Trainee at Whilter.AI I built React/TypeScript front-end features for a document-intelligence platform. I also ship Debrief (streaming RAG Q&A), Penaven — AI Ops Desk (Support + Hiring), and AI Sales Assistant CRM. Portfolio and both resumes: https://yatharthsharma.vercel.app. Open to full-time Software Developer roles — India and remote-friendly.",
   interests: ["Web Development", "Full-Stack Engineering", "AI & LLM Integration", "React"],
   currentlyLearning: [...skillBuilding],
   achievements: ["Pull Shark x2", "Quickdraw", "YOLO"],
@@ -380,10 +380,9 @@ export const journey: JourneyItem[] = [
     location: "Gurugram, Haryana",
     current: false,
     description: [
-      "Built production React/TypeScript interfaces and FastAPI/Node.js APIs for IntelliRAG, a document-intelligence RAG platform used in enterprise workflows.",
-      "Delivered 8+ end-to-end features across frontend, backend, and PostgreSQL — application workflows, admin dashboards, document-processing pipelines, and REST API integrations.",
-      "Developed reusable UI components and backend modules reused across multi-tenant SaaS tenants.",
-      "Wired PDF/DOCX ingestion, semantic search, RAG retrieval, and streaming RAG Q&A into production application workflows.",
+      "Built React/TypeScript front-end features for IntelliRAG, an enterprise document-intelligence platform.",
+      "Worked in a shared team codebase using Git branches and merges.",
+      "Fixed API documentation and cross-origin (CORS) configuration issues in the platform's back end.",
     ],
   },
   {
@@ -537,18 +536,10 @@ export const portfolioLinks: PortfolioLink[] = [
     featured: false,
     resumeTag: "Private · Whilter.AI",
     problem:
-      "B2B clients need org-isolated semantic search over proprietary documents with reliable retrieval quality and auditable, citation-backed answers.",
+      "Enterprise teams need to search and ask questions across their own documents.",
     result:
-      "Built core parts of Whilter.AI's document-intelligence RAG platform — org-isolated ingestion-to-retrieval pipelines, chunking, pgvector embedding storage, API contracts, and citation-backed RAG answers for enterprise B2B deployments.",
-    stack: [
-      "RAG",
-      "Embeddings",
-      "PostgreSQL",
-      "pgvector",
-      "Multi-tenant SaaS",
-      "FastAPI",
-      "Semantic search",
-    ],
+      "Contributed front-end features to Whilter.AI's private document-intelligence platform. Source confidential.",
+    stack: ["React", "TypeScript"],
   },
 ];
 
