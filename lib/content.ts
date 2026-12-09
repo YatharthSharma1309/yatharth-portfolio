@@ -382,7 +382,7 @@ export const journey: JourneyItem[] = [
     description: [
       "Built React/TypeScript front-end features for IntelliRAG, an enterprise document-intelligence platform.",
       "Worked in a shared team codebase using Git branches and merges.",
-      "Fixed API documentation and cross-origin (CORS) configuration issues in the platform's back end.",
+      "Troubleshot and fixed API documentation and cross-origin (CORS) configuration issues in the platform's back end.",
     ],
   },
   {

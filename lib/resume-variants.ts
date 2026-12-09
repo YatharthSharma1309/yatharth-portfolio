@@ -126,7 +126,7 @@ export const resumeProfiles: Record<ResumeVariantId, ResumeProfile> = {
         bullets: [
           "Built React/TypeScript front-end features for IntelliRAG, an enterprise document-intelligence platform.",
           "Worked in a shared team codebase using Git branches and merges.",
-          "Fixed API documentation and cross-origin (CORS) configuration issues in the platform's back end.",
+          "Troubleshot and fixed API documentation and cross-origin (CORS) configuration issues in the platform's back end.",
         ],
       },
       {
@@ -258,7 +258,7 @@ export const resumeProfiles: Record<ResumeVariantId, ResumeProfile> = {
         bullets: [
           "Built React/TypeScript front-end features for IntelliRAG, an enterprise document-intelligence platform.",
           "Worked in a shared team codebase using Git branches and merges.",
-          "Fixed API documentation and cross-origin (CORS) configuration issues in the platform's back end.",
+          "Troubleshot and fixed API documentation and cross-origin (CORS) configuration issues in the platform's back end.",
         ],
       },
       {
@@ -338,7 +338,7 @@ export const resumeProfiles: Record<ResumeVariantId, ResumeProfile> = {
 export const defaultResumeVariant: ResumeVariantId = "fullstack";
 
 /** Bump when regenerating PDFs so browsers pick up the new file. */
-export const RESUME_ASSET_VERSION = "20261209b";
+export const RESUME_ASSET_VERSION = "20261209c";
 
 export function resumePublicHref(filename: string): string {
   return `/resume/${filename}?v=${RESUME_ASSET_VERSION}`;
