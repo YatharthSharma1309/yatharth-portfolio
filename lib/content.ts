@@ -142,7 +142,7 @@ export const sectionCopy = {
       "Software Engineer Trainee at Whilter.AI (Dec 2025 — Jun 2026) — React/TypeScript front-end features for a document-intelligence platform",
       "Three live demos: Debrief (streaming RAG Q&A), Penaven — AI Ops Desk (Support + Hiring), and AI Sales Assistant CRM",
       "Open to full-time Software Developer roles · India & remote",
-      `Second resume for GenAI / RAG postings: ${targetedResume.role}`,
+      `Second resume for AI application, LLM, and RAG postings: ${targetedResume.role}`,
     ],
     stackHelper:
       "Tools I actually ship with in production — not a buzzword list.",
@@ -158,7 +158,7 @@ export const sectionCopy = {
   },
   contact: {
     title: "Open to full-time software engineering roles",
-    description: `Especially Software Developer roles on teams shipping React/TypeScript products. For Generative AI, LLM, or RAG postings, download the ${targetedResume.role} resume. Email is fastest.`,
+    description: `Especially Software Developer roles on teams shipping React/TypeScript products. For AI application, LLM, or RAG postings, download the ${targetedResume.role} resume. Email is fastest.`,
     responseTime: "I typically respond within 2 business days.",
     emailLabel: "Email Yatharth",
   },

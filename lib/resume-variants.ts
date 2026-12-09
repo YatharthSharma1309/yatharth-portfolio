@@ -196,13 +196,13 @@ export const resumeProfiles: Record<ResumeVariantId, ResumeProfile> = {
   ai: {
     id: "ai",
     filename: "yatharth-sharma-resume-ai.pdf",
-    downloadName: "Yatharth-Sharma-Resume-AI-GenAI.pdf",
-    label: "AI / GenAI",
+    downloadName: "Yatharth-Sharma-Resume-AI-Applications.pdf",
+    label: "AI Applications",
     whenToUse:
-      "Targeted PDF for Generative AI, LLM, RAG, and AI application engineering postings — headed AI / GenAI Engineer | RAG & LLM Applications.",
-    role: "AI / GenAI Engineer | RAG & LLM Applications",
+      "Targeted PDF for AI application, LLM, and RAG postings — headed Software Developer | AI Applications.",
+    role: "Software Developer | AI Applications",
     summary:
-      "AI / GenAI-focused developer who built React/TypeScript front-end features at Whilter.AI for a document-intelligence platform and shipped Debrief, Penaven, and AI Sales Assistant CRM.",
+      "Software developer building AI applications: React/TypeScript front-end features at Whilter.AI for a document-intelligence platform, plus deployed RAG and LLM projects (Debrief, Penaven, AI Sales Assistant CRM) built with FastAPI, Next.js, PostgreSQL, pgvector, and OpenRouter.",
     skillKeywords:
       "Python, TypeScript, JavaScript, SQL, RAG, LLM Applications, Embeddings, Semantic Search, pgvector, Prompt Engineering, OCR, Streaming, FastAPI, Node.js, Express, REST APIs, PostgreSQL, Prisma, JWT, OAuth, React, Next.js, Tailwind CSS, OpenRouter, Azure, AWS, Vercel, Railway, Neon, Docker, Git, GitHub, Playwright, Vitest",
     skillCategories: [
@@ -211,7 +211,7 @@ export const resumeProfiles: Record<ResumeVariantId, ResumeProfile> = {
         skills: ["Python", "TypeScript", "JavaScript", "SQL"],
       },
       {
-        label: "AI / GenAI",
+        label: "AI and LLM",
         skills: [
           "RAG",
           "LLM Applications",
@@ -282,7 +282,7 @@ export const resumeProfiles: Record<ResumeVariantId, ResumeProfile> = {
         ],
       },
     ],
-    projectTitle: "AI / GenAI Projects",
+    projectTitle: "AI Application Projects",
     projects: [
       {
         title: "Debrief — Decision Intelligence Workspace",
@@ -372,9 +372,9 @@ export const resumeDownloads: Record<ResumeVariantId, ResumeDownloadItem> = {
   ai: {
     href: resumePublicHref(resumeProfiles.ai.filename),
     download: resumeProfiles.ai.downloadName,
-    label: "Resume · AI / GenAI · RAG & LLM",
-    compactLabel: "Resume · AI / GenAI",
-    shortHint: "For RAG, LLM, and GenAI postings",
+    label: "Resume · Software Developer · AI Applications",
+    compactLabel: "Resume · AI Applications",
+    shortHint: "For AI, LLM, and RAG application roles",
     whenToUse: resumeProfiles.ai.whenToUse,
   },
 };

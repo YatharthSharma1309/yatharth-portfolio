@@ -9,7 +9,7 @@ Freelance offer (AI Hiring Desk): [yatharthsharma.vercel.app/hire](https://yatha
 ## Features
 
 - Featured AI/full-stack project cards with live demo links (defaults in `lib/demo-urls.ts`; override via env)
-- Career journey timeline and two downloadable resume PDFs (Software Developer and AI / GenAI)
+- Career journey timeline and two downloadable resume PDFs (Software Developer and AI Applications)
 - `/hire` conversion page for businesses (demo, pricing, FAQ, WhatsApp)
 - Digital Twin chat (OpenRouter) grounded in portfolio content
 - Contact form (Resend on Vercel)
@@ -41,7 +41,7 @@ Open [http://localhost:3000](http://localhost:3000).
 Both PDFs are linked from the homepage:
 
 - [Software Developer](https://yatharthsharma.vercel.app/resume/yatharth-sharma-resume.pdf) — Software Developer
-- [AI / GenAI](https://yatharthsharma.vercel.app/resume/yatharth-sharma-resume-ai.pdf) — AI / GenAI Engineer, RAG and LLM
+- [AI Applications](https://yatharthsharma.vercel.app/resume/yatharth-sharma-resume-ai.pdf) — Software Developer, AI Applications
 
 The email stays in the page 1 contact line. The page 2 header shows the name and role only.
 
