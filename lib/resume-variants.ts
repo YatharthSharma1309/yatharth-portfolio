@@ -328,17 +328,10 @@ export const resumeProfiles: Record<ResumeVariantId, ResumeProfile> = {
           "Contributed front-end features to Whilter.AI's private document-intelligence platform. Source confidential.",
         ],
       },
-      {
-        title: "TermLens — LegalTech SaaS",
-        stack: ["FastAPI", "Browser Extension", "Tauri", "Razorpay", "LLM APIs"],
-        bullets: [
-          "Built an AI-assisted LegalTech app that explains Terms, Privacy, and Refund policies in plain English, with risk scoring and clause-level flagging.",
-        ],
-      },
     ],
     education: [...education],
     certifications: [...certifications],
-    languages,
+    languages: "English (Fluent) · Hindi (Native)",
   },
 };
 
