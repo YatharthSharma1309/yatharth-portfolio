@@ -502,20 +502,6 @@ export const portfolioLinks: PortfolioLink[] = [
     stack: ["React", "Express", "Prisma", "PostgreSQL", "JWT", "OAuth", "OpenRouter", "HubSpot", "Salesforce"],
   },
   {
-    title: "TermLens — LegalTech SaaS",
-    description:
-      "Commercial LegalTech SaaS — explains Terms, Privacy, and Refund policies in plain English with risk scores. Source code confidential.",
-    href: "",
-    status: "Private",
-    featured: false,
-    resumeTag: "Private · Commercial SaaS",
-    problem:
-      "Users struggle to understand legal documents buried in dense Terms of Service and Privacy policies.",
-    result:
-      "Built commercial legal-tech SaaS with a FastAPI backend, browser extension, Tauri desktop app, and Razorpay billing — private codebase.",
-    stack: ["FastAPI", "Browser Extension", "Tauri", "Razorpay", "LLM APIs"],
-  },
-  {
     title: "EduTech — AI Document Processing",
     description:
       "OCR document processing with classification and structured export for educational workflows.",
@@ -550,6 +536,6 @@ export const morePortfolioLinks = portfolioLinks.filter((p) => !p.featured);
 export const resumeProjectLinks = portfolioLinks.filter((p) => p.featured);
 
 /** Private/confidential work summarized (with detail) on the resume PDF. */
-export const resumeConfidentialProjects = ["IntelliRAG", "TermLens — LegalTech SaaS"]
+export const resumeConfidentialProjects = ["IntelliRAG"]
   .map((title) => portfolioLinks.find((p) => p.title === title))
   .filter((p): p is PortfolioLink => Boolean(p));
