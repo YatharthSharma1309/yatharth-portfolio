@@ -69,7 +69,7 @@ const olderExperience = {
   },
   honeywell: {
     org: "Honeywell",
-    title: "Data Analyst",
+    title: "Data Analyst Intern",
     period: "Jan 2023",
     location: "India",
   },
@@ -338,7 +338,7 @@ export const resumeProfiles: Record<ResumeVariantId, ResumeProfile> = {
 export const defaultResumeVariant: ResumeVariantId = "fullstack";
 
 /** Bump when regenerating PDFs so browsers pick up the new file. */
-export const RESUME_ASSET_VERSION = "20261209d";
+export const RESUME_ASSET_VERSION = "20261209e";
 
 export function resumePublicHref(filename: string): string {
   return `/resume/${filename}?v=${RESUME_ASSET_VERSION}`;

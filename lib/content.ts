@@ -170,7 +170,7 @@ export const sectionCopy = {
   journey: {
     title: "From analytics into production software engineering",
     description:
-      "Data work at EY and Honeywell, early web development at Arctic Innovage, then production full-stack features at Whilter.AI — React, TypeScript, REST APIs, PostgreSQL, and RAG (retrieval-augmented generation) integrations.",
+      "Data work at EY and Honeywell, early web development at Arctic Innovage, then React/TypeScript front-end features at Whilter.AI, alongside full-stack and RAG projects of my own.",
   },
   digitalTwin: {
     description: `A conversational way to explore my background — roles, stack, projects, and which resume to use (default ${defaultResume.role} vs targeted ${targetedResume.role}). Answers are based on this portfolio's career data.`,
@@ -398,7 +398,7 @@ export const journey: JourneyItem[] = [
     ],
   },
   {
-    title: "Data Analyst",
+    title: "Data Analyst Intern",
     org: "Honeywell",
     period: "Jan 2023",
     location: "India",
